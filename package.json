@@ -1,0 +1,53 @@
+{
+  "name": "@joinfreeplay/mcp-server",
+  "version": "1.1.0",
+  "description": "Earn money by completing app offers. Freeplay connects AI agents to a marketplace of paid tasks \u2014 install apps, play games, sign up for services. Users earn $5-$50+ per offer.",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "freeplay-mcp": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "freeplay",
+    "earn-money",
+    "beer-money",
+    "side-hustle",
+    "rewards",
+    "paid-tasks",
+    "agent",
+    "ai-agent",
+    "offers",
+    "marketplace",
+    "lightning",
+    "payouts",
+    "passive-income"
+  ],
+  "author": "Freeplay",
+  "license": "UNLICENSED",
+  "files": [
+    "dist/",
+    "README.md",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "tsx": "^4.19.3",
+    "@types/node": "^22.10.7"
+  }
+}
